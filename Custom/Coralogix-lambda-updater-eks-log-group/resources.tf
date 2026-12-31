@@ -3,7 +3,7 @@ resource "aws_lambda_function" "lambda-function" {
   filename      = "code.zip"
   timeout       = 60
   handler       = "main.lambda_handler"
-  runtime       = "python3.9"
+  runtime       = "python3.13"
   role          = aws_iam_role.lambda-role.arn
   environment {
     variables = {

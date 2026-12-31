@@ -3,7 +3,7 @@ resource "aws_lambda_function" "sqs_lambda" {
   description   = "Sends CloudTrail logs to Coralogix"
   role          = aws_iam_role.lambda_role.arn
   handler       = "function.handler"
-  runtime       = "python3.9"
+  runtime       = "python3.13"
   architectures = ["x86_64"]
   timeout       = 300
   s3_bucket     = "snowbit-shared-resources"
