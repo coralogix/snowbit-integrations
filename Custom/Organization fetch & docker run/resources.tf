@@ -165,7 +165,7 @@ resource "aws_lambda_function" "role_updater" {
   function_name = "CSPM-Role-Organization-Updater-${random_string.id.id}"
   role          = aws_iam_role.role_updater.arn
   filename      = "lambda.py.zip"
-  runtime       = "python3.9"
+  runtime       = "python3.13"
   handler       = "lambda.lambda_handler"
   environment {
     variables = {
